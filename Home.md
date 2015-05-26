@@ -53,4 +53,4 @@ $ echo "1 some_path_to_image.jpg" | client search
 
 It should return some results.
 
-5. Run the node server in the directory donkey/demo/qbic-node.
+5. Run the node server in the directory donkey/demo/qbic-node.  This will start the demo page at port 38081.
