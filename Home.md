@@ -1,10 +1,10 @@
 # How to run QBIC demo?
 
-## Build Donkey
+## 1. Build Donkey
 
 See donkey/BUILD for instruction.
 
-## Configure and start the server.
+## 2. Configure and start the server.
 The server reads configuration from an XML file named donkey.xml by default.  The configure path can be changed via commandline.  Modify the following for QBIC demo.
 
 ```xml
@@ -29,7 +29,7 @@ Note that donkey.thrift.server.port is the port the server uses.  We'll use the 
 
 Create a directory named "db", and run the server program in the same directory.
 
-## Import image data
+## 3. Import image data
 
 Prepare an input list file, which should be a 3-column text file separated by tab, each line containing the information of one image, like the following:
 
@@ -58,6 +58,6 @@ $ echo "1 some_path_to_image.jpg" | client search
 
 It should return some results.
 
-## Run web server.
+## 4. Run web server.
 
 Run the nodejs server in the directory donkey/demo/qbic-node.  This will start the demo page at port 38081.
