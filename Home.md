@@ -22,6 +22,7 @@ The server reads configuration from an XML file named donkey.xml by default.  Th
     </thrift>
 </donkey>
 ```
+
 Note that donkey.thrift.server.port is the port the server uses.  We'll use the same config file for client, which will connect to the port donkey.thrift.client.port (of localhost).
 
 Create a directory named "db", and run the server program in the same directory.
