@@ -39,13 +39,13 @@ Third column: a json with a "thumb" field.
 Notes:
 Donkey treats first and third column are arbitrary strings.  Currently the client use tab as delimiter, so tab should not appear in those strings.  However, if the thrift API is used, it's OK to have tabs in the strings.
 
-4. Run client to import images (at the same directory where donkey.xml is):
+Run client to import images (at the same directory where donkey.xml is).
 
 ```
 $ client insert < LIST_FILE_CREATED ABOVE
 ```
 
-5. Verify that the server is running:
+4. Verify that the server is running:
 
 ```
 $ echo "1 some_path_to_image.jpg" | client search
@@ -53,4 +53,4 @@ $ echo "1 some_path_to_image.jpg" | client search
 
 It should return some results.
 
-6. Run the node server in the directory donkey/demo/qbic-node.
+5. Run the node server in the directory donkey/demo/qbic-node.
