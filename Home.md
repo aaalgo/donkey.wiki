@@ -49,6 +49,7 @@ $ client insert < LIST_FILE_CREATED ABOVE
 
 ```
 $ echo "1 some_path_to_image.jpg" | client search
+```
 
 It should return some results.
 
